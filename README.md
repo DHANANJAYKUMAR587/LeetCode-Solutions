@@ -153,6 +153,7 @@
 | [0344-reverse-string](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0648-replace-words](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0648-replace-words) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2278-percentage-of-letter-in-string](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2278-percentage-of-letter-in-string) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
@@ -239,6 +240,7 @@
 | ------- |
 | [0135-candy](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0135-candy) |
 | [0605-can-place-flowers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0605-can-place-flowers) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2405-optimal-partition-of-string](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2405-optimal-partition-of-string) |
@@ -249,6 +251,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2367-number-of-arithmetic-triplets](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2437-number-of-valid-clock-times](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2437-number-of-valid-clock-times) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
