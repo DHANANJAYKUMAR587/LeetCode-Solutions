@@ -17,6 +17,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2239-find-closest-number-to-zero](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2239-find-closest-number-to-zero) |
 | [2248-intersection-of-multiple-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2256-minimum-average-difference](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
