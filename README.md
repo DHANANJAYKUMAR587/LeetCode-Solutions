@@ -26,6 +26,7 @@
 | [2256-minimum-average-difference](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2293-min-max-game](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2293-min-max-game) |
+| [2295-replace-elements-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2303-calculate-amount-paid-in-taxes) |
@@ -96,6 +97,7 @@
 | [2248-intersection-of-multiple-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
+| [2295-replace-elements-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2325-decode-the-message](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2325-decode-the-message) |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2347-best-poker-hand](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2347-best-poker-hand) |
@@ -292,6 +294,7 @@
 |  |
 | ------- |
 | [2293-min-max-game](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2293-min-max-game) |
+| [2295-replace-elements-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
