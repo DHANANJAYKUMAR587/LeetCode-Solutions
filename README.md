@@ -17,6 +17,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2190-most-frequent-number-following-key-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
@@ -93,6 +94,7 @@
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0648-replace-words](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0648-replace-words) |
+| [2190-most-frequent-number-following-key-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2248-intersection-of-multiple-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
@@ -321,6 +323,7 @@
 ## Counting
 |  |
 | ------- |
+| [2190-most-frequent-number-following-key-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2248-intersection-of-multiple-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
