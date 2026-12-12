@@ -77,6 +77,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2923-find-champion-i](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2923-find-champion-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3769-sort-integers-by-binary-reflection](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3769-sort-integers-by-binary-reflection) |
 | [3903-smallest-stable-index-i](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
@@ -238,6 +239,7 @@
 | [2563-count-the-number-of-fair-pairs](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2740-find-the-value-of-the-partition](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2740-find-the-value-of-the-partition) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3769-sort-integers-by-binary-reflection](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3769-sort-integers-by-binary-reflection) |
 ## Math
 |  |
@@ -252,6 +254,7 @@
 | [2748-number-of-beautiful-pairs](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2748-number-of-beautiful-pairs) |
 | [2806-account-balance-after-rounded-purchase](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2806-account-balance-after-rounded-purchase) |
 | [2843-count-symmetric-integers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2843-count-symmetric-integers) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
 ## Greedy
@@ -269,6 +272,7 @@
 | [2542-maximum-subsequence-score](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2542-maximum-subsequence-score) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Enumeration
 |  |
 | ------- |
