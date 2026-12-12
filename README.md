@@ -95,6 +95,7 @@
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0648-replace-words](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0648-replace-words) |
+| [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2248-intersection-of-multiple-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2248-intersection-of-multiple-arrays) |
@@ -169,6 +170,7 @@
 | [0344-reverse-string](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0648-replace-words](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0648-replace-words) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
@@ -327,6 +329,7 @@
 ## Counting
 |  |
 | ------- |
+| [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2248-intersection-of-multiple-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2248-intersection-of-multiple-arrays) |
