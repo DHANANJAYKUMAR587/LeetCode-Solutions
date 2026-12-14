@@ -250,6 +250,7 @@
 | ------- |
 | [0189-rotate-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2364-count-number-of-bad-pairs](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2364-count-number-of-bad-pairs) |
 | [2485-find-the-pivot-integer](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2485-find-the-pivot-integer) |
@@ -303,6 +304,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2293-min-max-game](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2293-min-max-game) |
 | [2295-replace-elements-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2303-calculate-amount-paid-in-taxes) |
