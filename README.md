@@ -173,6 +173,7 @@
 | [0648-replace-words](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0648-replace-words) |
 | [1844-replace-all-digits-with-characters](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2138-divide-a-string-into-groups-of-size-k](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
@@ -307,6 +308,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2138-divide-a-string-into-groups-of-size-k](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2293-min-max-game](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2293-min-max-game) |
 | [2295-replace-elements-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
