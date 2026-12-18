@@ -18,6 +18,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2155-all-divisions-with-the-highest-score-of-a-binary-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2155-all-divisions-with-the-highest-score-of-a-binary-array) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
@@ -301,6 +302,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2799-count-complete-subarrays-in-an-array) |
