@@ -17,6 +17,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2155-all-divisions-with-the-highest-score-of-a-binary-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2155-all-divisions-with-the-highest-score-of-a-binary-array) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
@@ -87,6 +88,7 @@
 ## Matrix
 |  |
 | ------- |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2639-find-the-width-of-columns-of-a-grid) |
@@ -97,6 +99,7 @@
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0648-replace-words](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0648-replace-words) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
