@@ -16,6 +16,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2078-two-furthest-houses-with-different-colors](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2104-sum-of-subarray-ranges](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -281,6 +282,7 @@
 | ------- |
 | [0135-candy](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0135-candy) |
 | [0605-can-place-flowers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0605-can-place-flowers) |
+| [2078-two-furthest-houses-with-different-colors](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
