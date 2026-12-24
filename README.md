@@ -16,6 +16,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2073-time-needed-to-buy-tickets](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
@@ -323,6 +324,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2293-min-max-game](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2293-min-max-game) |
@@ -397,4 +399,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Queue
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
