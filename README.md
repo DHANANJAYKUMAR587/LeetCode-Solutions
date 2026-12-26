@@ -185,6 +185,7 @@
 | [0648-replace-words](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0648-replace-words) |
 | [1844-replace-all-digits-with-characters](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
+| [2063-vowels-of-all-substrings](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2103-rings-and-rods](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2103-rings-and-rods) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -269,6 +270,7 @@
 | ------- |
 | [0189-rotate-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2063-vowels-of-all-substrings](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2348-number-of-zero-filled-subarrays) |
@@ -395,6 +397,7 @@
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2063-vowels-of-all-substrings](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 ## Stack
 |  |
 | ------- |
@@ -408,4 +411,8 @@
 |  |
 | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
+## Combinatorics
+|  |
+| ------- |
+| [2063-vowels-of-all-substrings](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 <!---LeetCode Topics End-->
