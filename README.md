@@ -184,6 +184,7 @@
 | [0344-reverse-string](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0648-replace-words](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0648-replace-words) |
 | [1844-replace-all-digits-with-characters](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2047-number-of-valid-words-in-a-sentence](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2047-number-of-valid-words-in-a-sentence) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2063-vowels-of-all-substrings](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
