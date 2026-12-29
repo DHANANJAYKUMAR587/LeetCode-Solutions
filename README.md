@@ -105,6 +105,7 @@
 | [0187-repeated-dna-sequences](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0648-replace-words](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0648-replace-words) |
 | [1796-second-largest-digit-in-a-string](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
+| [2048-next-greater-numerically-balanced-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2094-finding-3-digit-even-numbers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
@@ -273,6 +274,7 @@
 | ------- |
 | [0189-rotate-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2048-next-greater-numerically-balanced-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2063-vowels-of-all-substrings](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
@@ -307,6 +309,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [2048-next-greater-numerically-balanced-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2094-finding-3-digit-even-numbers](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2367-number-of-arithmetic-triplets](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2367-number-of-arithmetic-triplets) |
@@ -364,6 +367,7 @@
 ## Counting
 |  |
 | ------- |
+| [2048-next-greater-numerically-balanced-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
@@ -418,4 +422,8 @@
 |  |
 | ------- |
 | [2063-vowels-of-all-substrings](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
+## Backtracking
+|  |
+| ------- |
+| [2048-next-greater-numerically-balanced-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2048-next-greater-numerically-balanced-number) |
 <!---LeetCode Topics End-->
