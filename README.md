@@ -426,4 +426,8 @@
 |  |
 | ------- |
 | [2048-next-greater-numerically-balanced-number](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/2048-next-greater-numerically-balanced-number) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/DHANANJAYKUMAR587/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
